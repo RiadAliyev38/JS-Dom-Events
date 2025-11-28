@@ -1,0 +1,122 @@
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.counter-container {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-width: 500px;
+    width: 100%;
+}
+
+.counter-title {
+    text-align: center;
+    color: #2d3748;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.counter-display {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.counter-value {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #667eea;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.counter-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.counter-btn {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    min-width: 140px;
+    cursor: pointer;
+}
+
+.btn-increment {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+}
+
+.btn-increment:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(16, 185, 129, 0.4);
+}
+
+.btn-increment:active {
+    transform: scale(0.98);
+}
+
+.btn-decrement {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+}
+
+.btn-decrement:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(239, 68, 68, 0.4);
+}
+
+.btn-decrement:active {
+    transform: scale(0.98);
+}
+
+.btn-reset {
+    background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);
+    color: white;
+}
+
+.btn-reset:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(107, 114, 128, 0.4);
+}
+
+.btn-reset:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 576px) {
+    .counter-container {
+        padding: 2rem;
+    }
+
+    .counter-value {
+        font-size: 3.5rem;
+    }
+
+    .counter-btn {
+        min-width: 90px;
+        padding: 0.7rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .counter-title {
+        font-size: 1.5rem;
+    }
+    
+    .counter-buttons {
+        gap: 0.5rem;
+    }
+}
